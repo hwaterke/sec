@@ -1,0 +1,5 @@
+overrides:
+  expo-sqlite: ~57.0.0
+allowBuilds:
+  esbuild: true
+  sqlite3: true

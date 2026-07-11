@@ -14,9 +14,6 @@
     "typecheck": "tsc --noEmit",
     "db:generate": "drizzle-kit generate"
   },
-  "overrides": {
-    "expo-sqlite": "~57.0.0"
-  },
   "dependencies": {
     "@expo/metro-runtime": "~57.0.3",
     "@expo/vector-icons": "^15.0.2",
@@ -42,6 +39,7 @@
     "react-dom": "19.2.3",
     "react-native": "0.86.0",
     "react-native-calendars": "^1.1314.0",
+    "react-native-css-interop": "0.2.6",
     "react-native-reanimated": "4.5.0",
     "react-native-safe-area-context": "~5.7.0",
     "react-native-screens": "4.25.2",
@@ -70,5 +68,6 @@
     "*.{js,jsx,ts,tsx,css,scss,json,md,yml}": [
       "prettier --write"
     ]
-  }
+  },
+  "packageManager": "pnpm@11.10.0+sha512.0b7f8b98060031904c017e3a41eb187a16d40eeb829b95c4f8cb03681761fc4ab53dd219115b9b447f4dce1a05a214764461e7d3703392a9f32f9511ce8c86c8"
 }
