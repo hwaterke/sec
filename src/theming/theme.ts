@@ -1,4 +1,4 @@
-import {DefaultTheme as DefaultNavigationTheme} from '@react-navigation/native'
+import {DefaultTheme as DefaultNavigationTheme} from 'expo-router'
 import {StyleSheet} from 'react-native'
 
 export const theme = {

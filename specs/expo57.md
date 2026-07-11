@@ -126,6 +126,15 @@ mismatches, changed expo-file-system signatures).
 - Remaining in step 2: migrate the 3 live `@react-navigation/native` imports and
   drop the package from `package.json`.
 
+### 2026-07-11 — Step 2 done (react-navigation imports migrated)
+
+- `ThemeProvider` (`src/app/_layout.tsx`), `DefaultTheme`
+  (`src/theming/theme.ts`), and `useFocusEffect` (`src/hooks/useExercise.ts`)
+  now import from `expo-router` directly.
+- Removed `@react-navigation/native` from `package.json`; lockfile updated.
+- Verification: zero `@react-navigation` references left in `src/`; typecheck
+  clean for `src/` (only the pre-existing `tools/` errors remain).
+
 ## Gotchas
 
 - **Stale lockfile breaks the SDK 57 npm resolution.** With the old SDK 55
