@@ -119,7 +119,7 @@ export const WorkoutSetForm = ({exercise, onSubmit, initialValues}: Props) => {
             name="repetitions"
             validators={{
               onBlur: z.string().refine((value) => /\d+/.test(value), {
-                message: 'Must be a number',
+                error: 'Must be a number',
               }),
             }}
           >
@@ -155,7 +155,7 @@ export const WorkoutSetForm = ({exercise, onSubmit, initialValues}: Props) => {
             name="weight"
             validators={{
               onBlur: z.string().refine((value) => /\d+/.test(value), {
-                message: 'Must be a number',
+                error: 'Must be a number',
               }),
             }}
           >
@@ -191,7 +191,7 @@ export const WorkoutSetForm = ({exercise, onSubmit, initialValues}: Props) => {
             name="distance"
             validators={{
               onBlur: z.string().refine((value) => /\d+/.test(value), {
-                message: 'Must be a number',
+                error: 'Must be a number',
               }),
             }}
           >
