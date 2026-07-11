@@ -143,6 +143,25 @@ mismatches, changed expo-file-system signatures).
   no other call sites need fixes.
 - Verification: typecheck clean for `src/`.
 
+### 2026-07-11 — Step 4 done (clean reinstall + full verification)
+
+- Clean reinstall, then fixed two expo-doctor failures:
+  - Top-level `splash` key is no longer valid in the SDK 57 app.json schema —
+    moved into the `expo-splash-screen` config plugin.
+  - Re-added `expo-constants` (peer of expo-router 57 — the "implicit package"
+    removal from step 1 was wrong for SDK 57) and added `expo-font` (peer of the
+    now-explicit `@expo/vector-icons`; also registered as config plugin).
+- Fixed 11 lint errors surfaced by the floated toolchain (typescript-eslint
+  8.43→8.63, TS 5.9→6.0) and by SDK 57 type changes (`File.delete()` is sync
+  `void` — removed a stray `await`/`async` around `resetDatabase`). Async
+  `onPress` handlers wrapped in the repo's `void innerFn()` idiom;
+  `${String(error)}` in error templates. Added generated `src/database/drizzle`
+  to `.eslintignore` (drizzle-kit regenerates it).
+- Verification: expo-doctor 20/20, typecheck clean (`src/`), lint clean,
+  `npx expo export -p ios --clear` bundles successfully (5.8MB hbc).
+- Not done: simulator smoke test (spec item 5) — requires a native dev build
+  (`expo run:ios`); left as manual follow-up.
+
 ## Gotchas
 
 - **Stale lockfile breaks the SDK 57 npm resolution.** With the old SDK 55

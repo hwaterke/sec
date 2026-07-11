@@ -8,7 +8,11 @@ export default function SettingsHome() {
   return (
     <View className="flex-1 bg-light-bg p-6 gap-2">
       <Stack.Screen options={{title: 'Settings'}} />
-      <Button onPress={() => DatabaseService.exportDatabase()}>
+      <Button
+        onPress={() => {
+          void DatabaseService.exportDatabase()
+        }}
+      >
         Export database
       </Button>
       <Button
@@ -20,7 +24,7 @@ export default function SettingsHome() {
             } catch (error) {
               Alert.alert(
                 'Error',
-                `Failed to import database: ${error instanceof Error ? error.message : error}`
+                `Failed to import database: ${error instanceof Error ? error.message : String(error)}`
               )
             }
           }
@@ -42,8 +46,8 @@ export default function SettingsHome() {
               {
                 text: 'Reset',
                 style: 'destructive',
-                onPress: async () => {
-                  await DatabaseService.resetDatabase()
+                onPress: () => {
+                  DatabaseService.resetDatabase()
                   Alert.alert('Success', 'Database has been reset')
                 },
               },

@@ -2,3 +2,4 @@ node_modules
 dist
 coverage
 *.codegen.tsx
+src/database/drizzle

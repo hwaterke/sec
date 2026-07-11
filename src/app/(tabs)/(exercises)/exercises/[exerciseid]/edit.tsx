@@ -45,16 +45,19 @@ export default function ExerciseEditScreen() {
             })
             router.back()
           } catch (error) {
-            alert(`Update exercise error ${error}`)
+            alert(`Update exercise error ${String(error)}`)
           }
         }}
       />
 
       <Button
         className="mt-4"
-        onPress={async () => {
-          await ExerciseService.remove({id: exerciseId})
-          router.replace('/(tabs)/(exercises)')
+        onPress={() => {
+          async function removeExercise() {
+            await ExerciseService.remove({id: exerciseId})
+            router.replace('/(tabs)/(exercises)')
+          }
+          void removeExercise()
         }}
       >
         Delete

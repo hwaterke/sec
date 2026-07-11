@@ -8,11 +8,6 @@
     "userInterfaceStyle": "automatic",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
     "updates": {
       "url": "https://u.expo.dev/963a7810-f528-11e6-80b5-fb64c6334b8c"
     },
@@ -38,7 +33,20 @@
       "policy": "sdkVersion"
     },
     "android": {},
-    "plugins": ["expo-router", "expo-sharing", "expo-sqlite"],
+    "plugins": [
+      "expo-router",
+      "expo-sharing",
+      "expo-sqlite",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ],
     "owner": "nauktis"
   }
 }

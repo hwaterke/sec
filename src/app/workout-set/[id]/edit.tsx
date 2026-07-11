@@ -71,9 +71,12 @@ export default function WorkoutSetEditScreen() {
 
       <Button
         className="mt-4"
-        onPress={async () => {
-          await WorkoutSetService.remove({id: params.id})
-          router.back()
+        onPress={() => {
+          async function removeWorkoutSet() {
+            await WorkoutSetService.remove({id: params.id})
+            router.back()
+          }
+          void removeWorkoutSet()
         }}
       >
         Delete

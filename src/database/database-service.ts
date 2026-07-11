@@ -35,5 +35,7 @@ export const DatabaseService = {
     return Sharing.shareAsync(databaseFile().uri)
   },
 
-  resetDatabase: () => databaseFile().delete(),
+  resetDatabase: () => {
+    databaseFile().delete()
+  },
 }

@@ -12,7 +12,7 @@ export default function ExerciseAddScreen() {
             await ExerciseService.create(values)
             router.back()
           } catch (error) {
-            alert(`Create exercise error ${error}`)
+            alert(`Create exercise error ${String(error)}`)
           }
         }}
       />
