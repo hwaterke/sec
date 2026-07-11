@@ -27,7 +27,7 @@ export const DatabaseService = {
       if (destFile.exists) {
         destFile.delete()
       }
-      sourceFile.copy(destFile)
+      await sourceFile.copy(destFile)
     }
   },
 

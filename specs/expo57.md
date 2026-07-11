@@ -135,6 +135,14 @@ mismatches, changed expo-file-system signatures).
 - Verification: zero `@react-navigation` references left in `src/`; typecheck
   clean for `src/` (only the pre-existing `tools/` errors remain).
 
+### 2026-07-11 — Step 3 done (expo-file-system async copy)
+
+- `await sourceFile.copy(destFile)` in `src/database/database-service.ts`.
+- Confirmed against expo-file-system 57 types: only `copy()`/`move()` became
+  async (`Promise<void>`); `create()`, `delete()`, and `exists` are unchanged —
+  no other call sites need fixes.
+- Verification: typecheck clean for `src/`.
+
 ## Gotchas
 
 - **Stale lockfile breaks the SDK 57 npm resolution.** With the old SDK 55
