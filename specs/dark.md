@@ -235,6 +235,14 @@ effect; check the splash image reads OK on black.
   workout-set modals verified by code + typecheck only; Step 5/6 verification
   will drive the set modals. `src/` typecheck + lint clean.
 
+- **2026-07-12 — Step 5 done.** Removed all 10 `placeholderTextColor="grey"`
+  props (3 ExerciseForm, 7 WorkoutSetForm), added `text-label` to the 8
+  switch-row labels and the WorkoutSetForm exercise heading. Verified on sim
+  both modes: New Set modal (white heading, dark inputs, legible placeholder)
+  and Edit Exercise switch labels now white in dark. Also confirmed the
+  workout-set "No data" state renders white-on-dark (deferred from Step 4).
+  `src/` typecheck + lint clean. Remaining: Step 6 (calendar), Step 7 (splash).
+
 ## Gotchas
 
 - `pnpm typecheck` fails on pre-existing untracked `tools/dump.ts` /

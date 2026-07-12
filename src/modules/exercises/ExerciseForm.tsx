@@ -65,7 +65,6 @@ export const ExerciseForm: React.FC<Props> = ({
                 onBlur={field.handleBlur}
                 value={field.state.value}
                 placeholder="Name"
-                placeholderTextColor="grey"
               />
               {field.state.meta.errors.length ? (
                 <ErrorText
@@ -94,7 +93,6 @@ export const ExerciseForm: React.FC<Props> = ({
                 onBlur={field.handleBlur}
                 value={field.state.value}
                 placeholder="Description"
-                placeholderTextColor="grey"
                 multiline
               />
               {field.state.meta.errors.length ? (
@@ -124,7 +122,6 @@ export const ExerciseForm: React.FC<Props> = ({
                 onBlur={field.handleBlur}
                 value={field.state.value}
                 placeholder="Muscle"
-                placeholderTextColor="grey"
               />
               {field.state.meta.errors.length ? (
                 <ErrorText
@@ -142,7 +139,7 @@ export const ExerciseForm: React.FC<Props> = ({
         {(field) => {
           return (
             <View className="flex-row justify-between items-center">
-              <Text>Repetitions</Text>
+              <Text className="text-label">Repetitions</Text>
               <Switch
                 onValueChange={field.handleChange}
                 value={field.state.value}
@@ -156,7 +153,7 @@ export const ExerciseForm: React.FC<Props> = ({
         {(field) => {
           return (
             <View className="flex-row justify-between items-center">
-              <Text>Weight</Text>
+              <Text className="text-label">Weight</Text>
               <Switch
                 onValueChange={field.handleChange}
                 value={field.state.value}
@@ -170,7 +167,7 @@ export const ExerciseForm: React.FC<Props> = ({
         {(field) => {
           return (
             <View className="flex-row justify-between items-center">
-              <Text>Time</Text>
+              <Text className="text-label">Time</Text>
               <Switch
                 onValueChange={field.handleChange}
                 value={field.state.value}
@@ -184,7 +181,7 @@ export const ExerciseForm: React.FC<Props> = ({
         {(field) => {
           return (
             <View className="flex-row justify-between items-center">
-              <Text>Distance</Text>
+              <Text className="text-label">Distance</Text>
               <Switch
                 onValueChange={field.handleChange}
                 value={field.state.value}
@@ -198,7 +195,7 @@ export const ExerciseForm: React.FC<Props> = ({
         {(field) => {
           return (
             <View className="flex-row justify-between items-center">
-              <Text>Cardio</Text>
+              <Text className="text-label">Cardio</Text>
               <Switch
                 onValueChange={field.handleChange}
                 value={field.state.value}
@@ -212,7 +209,7 @@ export const ExerciseForm: React.FC<Props> = ({
         {(field) => {
           return (
             <View className="flex-row justify-between items-center">
-              <Text>Machine</Text>
+              <Text className="text-label">Machine</Text>
               <Switch
                 onValueChange={field.handleChange}
                 value={field.state.value}
@@ -226,7 +223,7 @@ export const ExerciseForm: React.FC<Props> = ({
         {(field) => {
           return (
             <View className="flex-row justify-between items-center">
-              <Text>Dumbbell</Text>
+              <Text className="text-label">Dumbbell</Text>
               <Switch
                 onValueChange={field.handleChange}
                 value={field.state.value}
@@ -240,7 +237,7 @@ export const ExerciseForm: React.FC<Props> = ({
         {(field) => {
           return (
             <View className="flex-row justify-between items-center">
-              <Text>Barbell</Text>
+              <Text className="text-label">Barbell</Text>
               <Switch
                 onValueChange={field.handleChange}
                 value={field.state.value}

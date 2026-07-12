@@ -38,7 +38,7 @@ export const WorkoutSetForm = ({exercise, onSubmit, initialValues}: Props) => {
 
   return (
     <View className="gap-3">
-      <Text className="text-2xl">{exercise.name}</Text>
+      <Text className="text-2xl text-label">{exercise.name}</Text>
 
       <View className="flex-row gap-2">
         <View className="flex-1">
@@ -61,7 +61,6 @@ export const WorkoutSetForm = ({exercise, onSubmit, initialValues}: Props) => {
                     onBlur={field.handleBlur}
                     value={field.state.value}
                     placeholder="Execution date"
-                    placeholderTextColor="grey"
                   />
                   {field.state.meta.errors.length ? (
                     <ErrorText
@@ -96,7 +95,6 @@ export const WorkoutSetForm = ({exercise, onSubmit, initialValues}: Props) => {
                     onBlur={field.handleBlur}
                     value={field.state.value}
                     placeholder="Execution time"
-                    placeholderTextColor="grey"
                   />
                   {field.state.meta.errors.length ? (
                     <ErrorText
@@ -132,7 +130,6 @@ export const WorkoutSetForm = ({exercise, onSubmit, initialValues}: Props) => {
                     value={field.state.value}
                     placeholder="Repetitions"
                     keyboardType="numeric"
-                    placeholderTextColor="grey"
                   />
                   {field.state.meta.errors.length ? (
                     <ErrorText
@@ -168,7 +165,6 @@ export const WorkoutSetForm = ({exercise, onSubmit, initialValues}: Props) => {
                     value={field.state.value}
                     placeholder="Weight"
                     keyboardType="numeric"
-                    placeholderTextColor="grey"
                   />
                   {field.state.meta.errors.length ? (
                     <ErrorText
@@ -204,7 +200,6 @@ export const WorkoutSetForm = ({exercise, onSubmit, initialValues}: Props) => {
                     value={field.state.value}
                     placeholder="Distance"
                     keyboardType="numeric"
-                    placeholderTextColor="grey"
                   />
                   {field.state.meta.errors.length ? (
                     <ErrorText
@@ -241,7 +236,6 @@ export const WorkoutSetForm = ({exercise, onSubmit, initialValues}: Props) => {
                     onBlur={field.handleBlur}
                     value={field.state.value}
                     placeholder="Time"
-                    placeholderTextColor="grey"
                   />
                   {field.state.meta.errors.length ? (
                     <ErrorText
@@ -273,7 +267,6 @@ export const WorkoutSetForm = ({exercise, onSubmit, initialValues}: Props) => {
                   onBlur={field.handleBlur}
                   value={field.state.value}
                   placeholder="Notes"
-                  placeholderTextColor="grey"
                   multiline
                 />
                 {field.state.meta.errors.length ? (
