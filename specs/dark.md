@@ -217,6 +217,14 @@ effect; check the splash image reads OK on black.
   unchanged (#E9D460), dark edit mode shows the #5C4A00 olive — looks good, no
   tuning needed. `src/` typecheck + lint clean.
 
+- **2026-07-12 — Step 3 done.** All 7 components in `src/components/` updated
+  per the map (SectionHeader, Badge, Text, TextInput incl. baked-in
+  `placeholderText` PlatformColor, Button incl. `variant` prop + `?? ''` fix,
+  WorkoutSetRow, WorkoutSetMetrics). Verified on sim (history day screen, both
+  modes): dark rows are #1C1C1E with white labels + hairline separators; light
+  unchanged. Button/inputs/badge render check deferred to the Step 4/5 screens
+  that use them. `src/` typecheck + lint clean.
+
 ## Gotchas
 
 - `pnpm typecheck` fails on pre-existing untracked `tools/dump.ts` /

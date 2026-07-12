@@ -18,24 +18,24 @@ export const WorkoutSetMetrics = ({
     <View className="flex-row">
       {repetitions != null && (
         <>
-          <Text>{repetitions}</Text>
-          <Text className="text-gray-500"> x </Text>
+          <Text className="text-label">{repetitions}</Text>
+          <Text className="text-secondary-label"> x </Text>
         </>
       )}
 
       {weight != null && (
         <>
-          <Text>{weight}</Text>
-          <Text className="text-gray-500"> kg</Text>
+          <Text className="text-label">{weight}</Text>
+          <Text className="text-secondary-label"> kg</Text>
         </>
       )}
 
-      {time != null && <Text>{time} </Text>}
+      {time != null && <Text className="text-label">{time} </Text>}
 
       {distance != null && (
         <>
-          <Text>{distance}</Text>
-          <Text className="text-gray-500"> m</Text>
+          <Text className="text-label">{distance}</Text>
+          <Text className="text-secondary-label"> m</Text>
         </>
       )}
     </View>

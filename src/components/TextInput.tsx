@@ -1,9 +1,10 @@
-import {TextInput, TextInputProps} from 'react-native'
+import {PlatformColor, TextInput, TextInputProps} from 'react-native'
 
 export const Input = (props: TextInputProps) => {
   return (
     <TextInput
-      className="h-10 px-2 bg-white border border-gray-300 rounded-md"
+      className="h-10 px-2 text-label bg-card border border-separator rounded-md"
+      placeholderTextColor={PlatformColor('placeholderText')}
       {...props}
     />
   )
@@ -12,7 +13,8 @@ export const Input = (props: TextInputProps) => {
 export const Textarea = (props: TextInputProps) => {
   return (
     <TextInput
-      className="h-20 px-2 bg-white border border-gray-300 rounded-md"
+      className="h-20 px-2 text-label bg-card border border-separator rounded-md"
+      placeholderTextColor={PlatformColor('placeholderText')}
       {...props}
       multiline
     />

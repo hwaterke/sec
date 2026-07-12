@@ -2,7 +2,7 @@ import {Text} from 'react-native'
 
 export const Badge = ({text}: {text: string}) => {
   return (
-    <Text className="text-xs bg-white border border-gray-300 rounded-md p-1">
+    <Text className="text-xs text-label bg-card border border-separator rounded-md p-1">
       {text}
     </Text>
   )

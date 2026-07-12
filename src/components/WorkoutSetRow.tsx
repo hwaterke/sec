@@ -16,8 +16,10 @@ type Props = {
 
 export const WorkoutSetRow = ({value}: Props) => {
   return (
-    <View className="flex-row justify-between p-2 bg-white border-b border-gray-200">
-      <Text>{formatEpochTimestamp(value.executedAt)}</Text>
+    <View className="flex-row justify-between p-2 bg-card border-b-hairline border-separator">
+      <Text className="text-label">
+        {formatEpochTimestamp(value.executedAt)}
+      </Text>
       <WorkoutSetMetrics
         repetitions={value.repetitions}
         weight={value.weight}
