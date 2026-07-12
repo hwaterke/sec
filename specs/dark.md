@@ -251,7 +251,26 @@ effect; check the splash image reads OK on black.
   clean. Remaining: Step 7 (dark splash + rebuild) and the final full-app
   screenshot pass.
 
+- **2026-07-12 — Step 7 done — ALL STEPS COMPLETE.** Dark splash added. Two
+  deviations from the spec snippet: (1) `assets/splash.png` is opaque white (no
+  alpha), so reusing it on black showed a white square — generated
+  `assets/splash-dark.png` (white→black, gray dashed logo kept) and pointed
+  `dark.image` at it; (2) `expo run:ios` does NOT re-run prebuild when `ios/`
+  exists, so the config change needed an explicit
+  `npx expo prebuild -p ios --clean` before the rebuild. Verified on sim: dark
+  launch shows black splash with the logo, light splash unchanged, app boots
+  fine after the clean prebuild, Settings regression clean in both modes. Full
+  verification pass across steps: every screen checked in both modes; light-only
+  intended shifts confirmed (#F2F2F7 bg, blue buttons, blue calendar markers).
+
 ## Gotchas
+
+- `expo run:ios` skips prebuild when `ios/` already exists — after any
+  config-plugin / `app.json` plugin change, run
+  `npx expo prebuild -p ios --clean` first, then `expo run:ios`.
+- `assets/splash.png` has no alpha channel (opaque white bg) — dark splash needs
+  the separate `assets/splash-dark.png` (regenerate with a white→black pixel
+  swap if the logo changes).
 
 - `pnpm typecheck` fails on pre-existing untracked `tools/dump.ts` /
   `tools/migrate.ts` (missing node types) — ignore, verify only `src/` errors.
