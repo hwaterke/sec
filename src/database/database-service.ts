@@ -13,22 +13,28 @@ const databaseFile = () => {
 }
 
 export const DatabaseService = {
-  importDatabase: async (): Promise<void> => {
+  /**
+   * Returns true if a database was imported, false if the user cancelled.
+   */
+  importDatabase: async (): Promise<boolean> => {
     const file = await DocumentPicker.getDocumentAsync({
       copyToCacheDirectory: true,
     })
 
-    if (!isNullish(file.assets) && file.assets.length > 0) {
-      if (!databaseFolder().exists) {
-        databaseFolder().create()
-      }
-      const sourceFile = new File(file.assets[0].uri)
-      const destFile = databaseFile()
-      if (destFile.exists) {
-        destFile.delete()
-      }
-      await sourceFile.copy(destFile)
+    if (isNullish(file.assets) || file.assets.length === 0) {
+      return false
     }
+
+    if (!databaseFolder().exists) {
+      databaseFolder().create()
+    }
+    const sourceFile = new File(file.assets[0].uri)
+    const destFile = databaseFile()
+    if (destFile.exists) {
+      destFile.delete()
+    }
+    await sourceFile.copy(destFile)
+    return true
   },
 
   exportDatabase: (): Promise<void> => {
