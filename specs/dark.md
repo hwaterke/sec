@@ -211,6 +211,12 @@ effect; check the splash image reads OK on black.
   (unrelated). Note: other `bg-light-bg` usages now resolve to nothing until
   Steps 3–4 replace them.
 
+- **2026-07-12 — Step 2 done.** `theme.ts` rewritten to the spec's final shape
+  (dead tokens pruned; grep re-confirmed only `text.link` ×2 and
+  `background.editing` ×1 are referenced). Verified on sim: light edit mode
+  unchanged (#E9D460), dark edit mode shows the #5C4A00 olive — looks good, no
+  tuning needed. `src/` typecheck + lint clean.
+
 ## Gotchas
 
 - `pnpm typecheck` fails on pre-existing untracked `tools/dump.ts` /

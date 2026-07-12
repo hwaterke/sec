@@ -1,27 +1,14 @@
-import {PlatformColor, StyleSheet} from 'react-native'
+import {DynamicColorIOS, PlatformColor} from 'react-native'
 
 export const theme = {
   colors: {
     background: {
-      secondary: '#eee',
-      editing: '#E9D460',
-      row: 'white',
+      editing: DynamicColorIOS({light: '#E9D460', dark: '#5C4A00'}),
     },
-    border: '#ddd',
     text: {
-      primary: '#222',
-      secondary: '#999',
       link: PlatformColor('systemBlue'),
     },
-    button: {
-      primary: {
-        text: 'white',
-        background: '#333',
-      },
-    },
   },
-
-  borderWidth: StyleSheet.hairlineWidth,
 }
 
 export type Theme = typeof theme
