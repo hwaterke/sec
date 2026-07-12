@@ -41,7 +41,7 @@ export default function HistoryScreen() {
       {showCalendar ? (
         <ScrollView
           contentInsetAdjustmentBehavior="automatic"
-          className="flex-1 bg-light-bg"
+          className="flex-1 bg-grouped-bg"
         >
           <Calendar
             enableSwipeMonths
@@ -66,7 +66,7 @@ export default function HistoryScreen() {
       ) : (
         <FlatList
           contentInsetAdjustmentBehavior="automatic"
-          className="flex-1 bg-light-bg"
+          className="flex-1 bg-grouped-bg"
           data={workoutDays}
           renderItem={({item: {date, count}}) => (
             <TouchableOpacity
