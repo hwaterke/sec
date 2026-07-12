@@ -32,11 +32,11 @@ export default function ExerciseDetailScreen() {
   )
 
   if (!exercise) {
-    return <Text>No data</Text>
+    return <Text className="text-label">No data</Text>
   }
 
   return (
-    <View className="flex-1 bg-light-bg p-6 gap-2">
+    <View className="flex-1 bg-grouped-bg p-6 gap-2">
       <Stack.Screen
         options={{
           headerRight: () => (
@@ -51,9 +51,11 @@ export default function ExerciseDetailScreen() {
       />
 
       <View>
-        <Text className="text-2xl">{exercise.name}</Text>
+        <Text className="text-2xl text-label">{exercise.name}</Text>
         {!isNullish(exercise.description) && (
-          <Text className="text-sm">{exercise.description}</Text>
+          <Text className="text-sm text-secondary-label">
+            {exercise.description}
+          </Text>
         )}
         <View className="flex flex-row gap-1">
           {exercise.hasRepetitions && <Badge text="Repetitions" />}
@@ -106,12 +108,16 @@ export default function ExerciseDetailScreen() {
       </Button>
 
       <View className="flex-row">
-        <Text>Created at:</Text>
-        <Text>{formatEpochTimestamp(exercise.createdAt)}</Text>
+        <Text className="text-secondary-label">Created at: </Text>
+        <Text className="text-label">
+          {formatEpochTimestamp(exercise.createdAt)}
+        </Text>
       </View>
       <View className="flex-row">
-        <Text>Updated at:</Text>
-        <Text>{formatEpochTimestamp(exercise.updatedAt)}</Text>
+        <Text className="text-secondary-label">Updated at: </Text>
+        <Text className="text-label">
+          {formatEpochTimestamp(exercise.updatedAt)}
+        </Text>
       </View>
     </View>
   )

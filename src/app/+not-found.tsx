@@ -6,10 +6,10 @@ export default function NotFoundScreen() {
   return (
     <>
       <Stack.Screen options={{title: 'Oops!'}} />
-      <SafeAreaView>
-        <Text>This screen doesn't exist.</Text>
+      <SafeAreaView className="flex-1 items-center justify-center">
+        <Text className="text-label">This screen doesn't exist.</Text>
         <Link href="/">
-          <Text>Go to home screen!</Text>
+          <Text className="text-tint">Go to home screen!</Text>
         </Link>
       </SafeAreaView>
     </>

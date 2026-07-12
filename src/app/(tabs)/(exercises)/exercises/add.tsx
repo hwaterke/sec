@@ -5,7 +5,7 @@ import {ExerciseService} from '../../../../services/ExerciseService'
 
 export default function ExerciseAddScreen() {
   return (
-    <ScrollView className="flex-1 bg-light-bg p-3">
+    <ScrollView className="flex-1 bg-grouped-bg p-3">
       <ExerciseForm
         onSubmit={async (values) => {
           try {

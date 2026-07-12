@@ -24,11 +24,11 @@ export default function WorkoutSetAddScreen() {
   })
 
   if (!exercise) {
-    return <Text>No data</Text>
+    return <Text className="text-label">No data</Text>
   }
 
   return (
-    <View className="flex-1 bg-light-bg p-3">
+    <View className="flex-1 bg-grouped-bg p-3">
       <WorkoutSetForm
         exercise={exercise}
         initialValues={{

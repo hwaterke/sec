@@ -71,8 +71,8 @@ export default function ExerciseListScreen() {
               router.navigate(`/exercises/${item.id}`)
             }}
           >
-            <View className="flex flex-row items-center p-4 bg-white border-b border-gray-200">
-              <Text className="text-gray-900">{item.name}</Text>
+            <View className="flex flex-row items-center p-4 bg-card border-b-hairline border-separator">
+              <Text className="text-label">{item.name}</Text>
             </View>
           </TouchableOpacity>
         )}

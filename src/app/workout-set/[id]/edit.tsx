@@ -23,7 +23,7 @@ export default function WorkoutSetEditScreen() {
   }, [params.id])
 
   if (!ws) {
-    return <Text>No data</Text>
+    return <Text className="text-label">No data</Text>
   }
 
   const executedAt = Temporal.Instant.fromEpochMilliseconds(
@@ -31,7 +31,7 @@ export default function WorkoutSetEditScreen() {
   ).toZonedDateTimeISO(Temporal.Now.zonedDateTimeISO())
 
   return (
-    <View className="flex-1 bg-light-bg p-3">
+    <View className="flex-1 bg-grouped-bg p-3">
       <WorkoutSetForm
         exercise={ws.exercise}
         initialValues={{
@@ -70,6 +70,7 @@ export default function WorkoutSetEditScreen() {
       />
 
       <Button
+        variant="destructive"
         className="mt-4"
         onPress={() => {
           async function removeWorkoutSet() {

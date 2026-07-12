@@ -74,9 +74,9 @@ export default function HistoryScreen() {
                 router.navigate(`/history/${date}`)
               }}
             >
-              <View className="flex flex-row justify-between items-center p-4 bg-white border-b border-gray-200">
-                <Text>{formatDate(date)}</Text>
-                <Text>{count}</Text>
+              <View className="flex flex-row justify-between items-center p-4 bg-card border-b-hairline border-separator">
+                <Text className="text-label">{formatDate(date)}</Text>
+                <Text className="text-label">{count}</Text>
               </View>
             </TouchableOpacity>
           )}

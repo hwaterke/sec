@@ -60,8 +60,8 @@ export default function HistoryDayScreen() {
 
   if (workoutSets.length === 0) {
     return (
-      <View className="flex-1 bg-light-bg">
-        <Text>Nothing on that day</Text>
+      <View className="flex-1 bg-grouped-bg">
+        <Text className="text-label">Nothing on that day</Text>
       </View>
     )
   }
@@ -99,32 +99,36 @@ export default function HistoryDayScreen() {
         }}
         ListHeaderComponent={() => {
           return (
-            <View className="px-4 py-2 bg-white gap-2">
-              <Text className="text-xl font-bold">{formatDate(date)}</Text>
+            <View className="px-4 py-2 bg-card gap-2">
+              <Text className="text-xl font-bold text-label">
+                {formatDate(date)}
+              </Text>
               <View className="flex-row justify-between">
                 <View className="flex-row">
-                  <Text className="text-gray-500">Total time: </Text>
-                  <Text className="font-bold">
+                  <Text className="text-secondary-label">Total time: </Text>
+                  <Text className="font-bold text-label">
                     {formatTimeBetween(startTime, lastWorkoutSet.executedAt)}
                   </Text>
                 </View>
                 <View className="flex-row">
-                  <Text className="text-gray-500">From </Text>
-                  <Text className="font-bold">
+                  <Text className="text-secondary-label">From </Text>
+                  <Text className="font-bold text-label">
                     {formatEpochTime(startTime)}
                   </Text>
-                  <Text className="text-gray-500"> to </Text>
-                  <Text className="font-bold">
+                  <Text className="text-secondary-label"> to </Text>
+                  <Text className="font-bold text-label">
                     {formatEpochTime(lastWorkoutSet.executedAt)}
                   </Text>
                 </View>
               </View>
 
               <View className="items-center justify-around">
-                <Text className="text-2xl font-bold">
+                <Text className="text-2xl font-bold text-label">
                   <TimeSince timestamp={lastWorkoutSet.executedAt} />
                 </Text>
-                <Text className="text-gray-500">Time since last exercise</Text>
+                <Text className="text-secondary-label">
+                  Time since last exercise
+                </Text>
               </View>
             </View>
           )

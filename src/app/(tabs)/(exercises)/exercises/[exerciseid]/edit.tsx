@@ -17,12 +17,11 @@ export default function ExerciseEditScreen() {
   })
 
   if (!exercise) {
-    return <Text>Loading</Text>
+    return <Text className="text-label">Loading</Text>
   }
 
   return (
-    <ScrollView className="flex-1 bg-light-bg p-3">
-      <Text>EDITING</Text>
+    <ScrollView className="flex-1 bg-grouped-bg p-3">
       <ExerciseForm
         initialValues={{
           name: exercise.name,
@@ -51,6 +50,7 @@ export default function ExerciseEditScreen() {
       />
 
       <Button
+        variant="destructive"
         className="mt-4"
         onPress={() => {
           async function removeExercise() {

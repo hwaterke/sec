@@ -225,6 +225,16 @@ effect; check the splash image reads OK on black.
   unchanged. Button/inputs/badge render check deferred to the Step 4/5 screens
   that use them. `src/` typecheck + lint clean.
 
+- **2026-07-12 — Step 4 done.** All 9 screens updated per the map (incl. EDITING
+  marker removal, `variant="destructive"` on both Delete buttons, not-found
+  centering). Grep confirms zero
+  `bg-light-bg|bg-white|text-gray-*|border-gray-*|text-red-500` left in `src/`.
+  Verified on sim in both modes: Exercises list/detail (dark cards, tint
+  button), Edit Exercise modal (dark inputs + white text, red Delete, light
+  regression clean), history day + list from earlier steps. Not-found and
+  workout-set modals verified by code + typecheck only; Step 5/6 verification
+  will drive the set modals. `src/` typecheck + lint clean.
+
 ## Gotchas
 
 - `pnpm typecheck` fails on pre-existing untracked `tools/dump.ts` /
