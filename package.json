@@ -16,6 +16,7 @@
   },
   "dependencies": {
     "@expo/metro-runtime": "~57.0.3",
+    "@expo/ui": "~57.0.4",
     "@expo/vector-icons": "^15.0.2",
     "@paralleldrive/cuid2": "^2.2.2",
     "@tanstack/react-form": "^1.29.1",
@@ -27,6 +28,7 @@
     "expo-drizzle-studio-plugin": "^0.2.1",
     "expo-file-system": "~57.0.0",
     "expo-font": "~57.0.0",
+    "expo-haptics": "~57.0.0",
     "expo-linking": "~57.0.2",
     "expo-router": "~57.0.4",
     "expo-sharing": "~57.0.3",

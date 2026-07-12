@@ -3,7 +3,7 @@
     "name": "Sec",
     "slug": "sec",
     "scheme": "sec",
-    "platforms": ["ios", "android"],
+    "platforms": ["ios"],
     "version": "1.0.0",
     "userInterfaceStyle": "automatic",
     "orientation": "portrait",
@@ -32,7 +32,6 @@
     "runtimeVersion": {
       "policy": "sdkVersion"
     },
-    "android": {},
     "plugins": [
       "expo-router",
       "expo-sharing",
