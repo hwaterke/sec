@@ -243,6 +243,14 @@ effect; check the splash image reads OK on black.
   workout-set "No data" state renders white-on-dark (deferred from Step 4).
   `src/` typecheck + lint clean. Remaining: Step 6 (calendar), Step 7 (splash).
 
+- **2026-07-12 — Step 6 done.** Calendar themed exactly per the spec snippet
+  (`key={colorScheme}` + explicit hex pairs). Verified on sim: light calendar
+  now blends with grouped bg, marker teal→blue as intended; live appearance
+  toggle on the calendar screen remounts correctly in BOTH directions
+  (light→dark→light, spec Verification #5 covered). `src/` typecheck + lint
+  clean. Remaining: Step 7 (dark splash + rebuild) and the final full-app
+  screenshot pass.
+
 ## Gotchas
 
 - `pnpm typecheck` fails on pre-existing untracked `tools/dump.ts` /
