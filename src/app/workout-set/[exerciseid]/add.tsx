@@ -59,6 +59,7 @@ export default function WorkoutSetAddScreen() {
             notes: v.notes,
           })
 
+          router.dismiss()
           router.navigate({
             pathname: '/(tabs)/history/[date]',
             params: {

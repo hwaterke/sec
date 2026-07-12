@@ -12,6 +12,7 @@ export default function ExercisesLayout() {
         name="index"
         options={{
           title: 'Exercises',
+          headerLargeTitle: true,
           headerRight: () => (
             <TouchableOpacity
               onPress={() => {
@@ -33,12 +34,13 @@ export default function ExercisesLayout() {
         name="exercises/[exerciseid]/edit"
         options={{
           title: 'Edit Exercise',
-          headerStyle: {
-            backgroundColor: theme.colors.background.editing,
-          },
+          presentation: 'modal',
         }}
       />
-      <Stack.Screen name="exercises/add" options={{title: 'New Exercise'}} />
+      <Stack.Screen
+        name="exercises/add"
+        options={{title: 'New Exercise', presentation: 'modal'}}
+      />
     </Stack>
   )
 }

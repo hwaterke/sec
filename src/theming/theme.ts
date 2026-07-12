@@ -1,10 +1,8 @@
-import {DefaultTheme as DefaultNavigationTheme} from 'expo-router'
-import {StyleSheet} from 'react-native'
+import {PlatformColor, StyleSheet} from 'react-native'
 
 export const theme = {
   colors: {
     background: {
-      primary: '#80CBC4',
       secondary: '#eee',
       editing: '#E9D460',
       row: 'white',
@@ -13,8 +11,7 @@ export const theme = {
     text: {
       primary: '#222',
       secondary: '#999',
-      link: 'white',
-      header: 'white',
+      link: PlatformColor('systemBlue'),
     },
     button: {
       primary: {
@@ -25,17 +22,6 @@ export const theme = {
   },
 
   borderWidth: StyleSheet.hairlineWidth,
-
-  navigation: {
-    ...DefaultNavigationTheme,
-    colors: {
-      ...DefaultNavigationTheme.colors,
-      primary: 'white',
-      card: '#80CBC4',
-      text: 'white',
-      background: '#f5f5f5',
-    },
-  },
 }
 
 export type Theme = typeof theme

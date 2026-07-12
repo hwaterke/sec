@@ -7,8 +7,8 @@ type Props = {
 
 export const SectionHeader: React.FC<Props> = ({children}) => {
   return (
-    <View className="bg-primary px-2 py-1">
-      <Text className="font-bold text-white">{children}</Text>
+    <View className="bg-light-bg px-4 pt-4 pb-1">
+      <Text className="text-[13px] uppercase text-gray-500">{children}</Text>
     </View>
   )
 }

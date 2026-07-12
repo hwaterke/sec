@@ -1,17 +1,17 @@
 import 'react-native-reanimated'
 import {useMigrations} from 'drizzle-orm/expo-sqlite/migrator'
 import {useDrizzleStudio} from 'expo-drizzle-studio-plugin'
-import {Stack, ThemeProvider} from 'expo-router'
+import {DarkTheme, DefaultTheme, Stack, ThemeProvider} from 'expo-router'
 import {StatusBar} from 'expo-status-bar'
-import {Text} from 'react-native'
+import {Text, useColorScheme} from 'react-native'
 import {SafeAreaView} from 'react-native-safe-area-context'
 import {isNullish} from 'remeda'
 import {db, expoDb} from '../database/datasource'
 import migrations from '../database/drizzle/migrations'
-import {theme} from '../theming/theme'
 import '../global.css'
 
 export default function RootLayout() {
+  const colorScheme = useColorScheme()
   const {success, error} = useMigrations(db, migrations)
   useDrizzleStudio(expoDb)
 
@@ -32,17 +32,16 @@ export default function RootLayout() {
   }
 
   return (
-    <ThemeProvider value={theme.navigation}>
+    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
       <Stack>
         <Stack.Screen name="(tabs)" options={{headerShown: false}} />
-        <Stack.Screen name="workout-set/[exerciseid]/add" />
+        <Stack.Screen
+          name="workout-set/[exerciseid]/add"
+          options={{title: 'New Set', presentation: 'modal'}}
+        />
         <Stack.Screen
           name="workout-set/[id]/edit"
-          options={{
-            headerStyle: {
-              backgroundColor: theme.colors.background.editing,
-            },
-          }}
+          options={{title: 'Edit Set', presentation: 'modal'}}
         />
         <Stack.Screen name="+not-found" />
       </Stack>

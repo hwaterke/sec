@@ -1,10 +1,8 @@
-import {Ionicons} from '@expo/vector-icons'
-import {useFocusEffect, useRouter} from 'expo-router'
+import {Stack, useFocusEffect, useRouter} from 'expo-router'
 import React, {useCallback, useEffect, useState} from 'react'
 import {SectionList, Text, TouchableOpacity, View} from 'react-native'
 import {groupBy, sortBy} from 'remeda'
 import {SectionHeader} from '../../../components/SectionHeader'
-import {Input} from '../../../components/TextInput'
 import {Exercise} from '../../../database/schema'
 import {ExerciseService} from '../../../services/ExerciseService'
 
@@ -49,28 +47,23 @@ export default function ExerciseListScreen() {
   }, [exercises, searchText])
 
   return (
-    <View style={{flex: 1}}>
-      <View className="flex-row p-2 items-center bg-white">
-        <View className="flex-1">
-          <Input
-            value={searchText}
-            onChangeText={setSearchText}
-            placeholder="Search exercises..."
-            placeholderTextColor="grey"
-          />
-        </View>
-        {searchText !== '' && (
-          <TouchableOpacity
-            className="p-2"
-            onPress={() => {
+    <>
+      <Stack.Screen
+        options={{
+          headerSearchBarOptions: {
+            placeholder: 'Search exercises...',
+            obscureBackground: false,
+            onChangeText: (event) => {
+              setSearchText(event.nativeEvent.text)
+            },
+            onCancelButtonPress: () => {
               setSearchText('')
-            }}
-          >
-            <Ionicons name="close-circle" size={24} color="#666666" />
-          </TouchableOpacity>
-        )}
-      </View>
+            },
+          },
+        }}
+      />
       <SectionList
+        contentInsetAdjustmentBehavior="automatic"
         style={{flex: 1}}
         renderItem={({item}) => (
           <TouchableOpacity
@@ -89,6 +82,6 @@ export default function ExerciseListScreen() {
         keyExtractor={(item) => item.id}
         sections={exercisesByMuscle}
       />
-    </View>
+    </>
   )
 }

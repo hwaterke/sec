@@ -12,7 +12,6 @@ import {TimeSince} from '../../../components/TimeSince'
 import {WorkoutSetRow} from '../../../components/WorkoutSetRow'
 import {WorkoutSetWithExercise} from '../../../database/schema'
 import {WorkoutSetService} from '../../../services/WorkoutSetService'
-import {globalScreenOptions} from '../../../theming/globalScreenOption'
 import {theme} from '../../../theming/theme'
 import {
   formatDate,
@@ -82,12 +81,6 @@ export default function HistoryDayScreen() {
       <Stack.Screen
         options={{
           title: date,
-          headerStyle: {
-            ...globalScreenOptions.headerStyle,
-            backgroundColor: isEditing
-              ? theme.colors.background.editing
-              : theme.navigation.colors.card,
-          },
           headerRight: () => (
             <TextButton
               title={isEditing ? 'Done' : 'Edit'}
@@ -99,6 +92,11 @@ export default function HistoryDayScreen() {
         }}
       />
       <SectionList
+        style={{
+          backgroundColor: isEditing
+            ? theme.colors.background.editing
+            : undefined,
+        }}
         ListHeaderComponent={() => {
           return (
             <View className="px-4 py-2 bg-white gap-2">

@@ -1,6 +1,6 @@
 import {router, Stack, useFocusEffect} from 'expo-router'
 import React, {useCallback, useState} from 'react'
-import {FlatList, Text, TouchableOpacity, View} from 'react-native'
+import {FlatList, ScrollView, Text, TouchableOpacity, View} from 'react-native'
 import {Calendar, DateData} from 'react-native-calendars'
 import {TextButton} from '../../../components/TextButton'
 import {WorkoutSetService} from '../../../services/WorkoutSetService'
@@ -24,7 +24,7 @@ export default function HistoryScreen() {
   )
 
   return (
-    <View className="flex-1 bg-light-bg">
+    <>
       <Stack.Screen
         options={{
           title: 'History',
@@ -39,27 +39,34 @@ export default function HistoryScreen() {
         }}
       />
       {showCalendar ? (
-        <Calendar
-          enableSwipeMonths
-          firstDay={1}
-          markedDates={workoutDays.reduce(
-            (acc: Record<string, {selected: boolean}>, day) => {
-              acc[day.date] = {selected: true}
-              return acc
-            },
-            {}
-          )}
-          onDayPress={(day: DateData) => {
-            const workoutDay = workoutDays.find(
-              ({date}) => date === day.dateString
-            )
-            if (workoutDay) {
-              router.navigate(`/history/${workoutDay.date}`)
-            }
-          }}
-        />
+        <ScrollView
+          contentInsetAdjustmentBehavior="automatic"
+          className="flex-1 bg-light-bg"
+        >
+          <Calendar
+            enableSwipeMonths
+            firstDay={1}
+            markedDates={workoutDays.reduce(
+              (acc: Record<string, {selected: boolean}>, day) => {
+                acc[day.date] = {selected: true}
+                return acc
+              },
+              {}
+            )}
+            onDayPress={(day: DateData) => {
+              const workoutDay = workoutDays.find(
+                ({date}) => date === day.dateString
+              )
+              if (workoutDay) {
+                router.navigate(`/history/${workoutDay.date}`)
+              }
+            }}
+          />
+        </ScrollView>
       ) : (
         <FlatList
+          contentInsetAdjustmentBehavior="automatic"
+          className="flex-1 bg-light-bg"
           data={workoutDays}
           renderItem={({item: {date, count}}) => (
             <TouchableOpacity
@@ -76,6 +83,6 @@ export default function HistoryScreen() {
           keyExtractor={(item) => item.date}
         />
       )}
-    </View>
+    </>
   )
 }
