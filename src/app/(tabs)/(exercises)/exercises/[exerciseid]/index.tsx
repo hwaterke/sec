@@ -1,6 +1,6 @@
 import {router, Stack, useFocusEffect, useLocalSearchParams} from 'expo-router'
 import React, {useCallback, useState} from 'react'
-import {Text, TouchableOpacity, View} from 'react-native'
+import {ScrollView, Text, TouchableOpacity, View} from 'react-native'
 import {isNullish} from 'remeda'
 import {Badge} from '../../../../../components/Badge'
 import {Button} from '../../../../../components/Button'
@@ -36,7 +36,11 @@ export default function ExerciseDetailScreen() {
   }
 
   return (
-    <View className="flex-1 bg-grouped-bg p-6 gap-2">
+    <ScrollView
+      className="flex-1 bg-grouped-bg"
+      contentContainerClassName="p-6 gap-2"
+      contentInsetAdjustmentBehavior="automatic"
+    >
       <Stack.Screen
         options={{
           headerRight: () => (
@@ -119,6 +123,6 @@ export default function ExerciseDetailScreen() {
           {formatEpochTimestamp(exercise.updatedAt)}
         </Text>
       </View>
-    </View>
+    </ScrollView>
   )
 }
