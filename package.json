@@ -17,7 +17,6 @@
   "dependencies": {
     "@expo/metro-runtime": "~58.0.18",
     "@expo/ui": "~58.1.0",
-    "@expo/vector-icons": "^15.0.2",
     "@paralleldrive/cuid2": "^2.2.2",
     "@tanstack/react-form": "^1.33.6",
     "drizzle-orm": "^0.45.4",

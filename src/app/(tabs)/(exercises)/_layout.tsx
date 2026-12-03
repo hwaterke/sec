@@ -1,11 +1,7 @@
-import {Ionicons} from '@expo/vector-icons'
-import {Stack, useRouter} from 'expo-router'
+import {Stack} from 'expo-router'
 import React from 'react'
-import {TouchableOpacity} from 'react-native'
-import {theme} from '../../../theming/theme'
 
 export default function ExercisesLayout() {
-  const router = useRouter()
   return (
     <Stack>
       <Stack.Screen
@@ -13,15 +9,6 @@ export default function ExercisesLayout() {
         options={{
           title: 'Exercises',
           headerLargeTitle: true,
-          headerRight: () => (
-            <TouchableOpacity
-              onPress={() => {
-                router.navigate('/exercises/add')
-              }}
-            >
-              <Ionicons name="add" size={24} color={theme.colors.text.link} />
-            </TouchableOpacity>
-          ),
         }}
       />
       <Stack.Screen

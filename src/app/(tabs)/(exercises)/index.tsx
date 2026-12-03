@@ -82,6 +82,15 @@ export default function ExerciseListScreen() {
         keyExtractor={(item) => item.id}
         sections={exercisesByMuscle}
       />
+      <Stack.Toolbar placement="right">
+        <Stack.Toolbar.Button
+          icon="plus"
+          accessibilityLabel="Add exercise"
+          onPress={() => {
+            router.navigate('/exercises/add')
+          }}
+        />
+      </Stack.Toolbar>
     </>
   )
 }
