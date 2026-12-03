@@ -1,53 +1,81 @@
 {
-  "version": 1,
   "skills": {
     "Expo UI SwiftUI": {
-      "source": "expo/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "plugins/expo/skills/expo-ui-swift-ui/SKILL.md",
-      "computedHash": "409d466e43888f62987ceaf5c8be34aa76a49328528ebe290bab866f6d07e958"
+      "source": "expo/skills",
+      "sourceType": "github"
     },
     "building-native-ui": {
-      "source": "expo/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "plugins/expo/skills/building-native-ui/SKILL.md",
-      "computedHash": "342df93f481a0dba919f372d6c7b40d2b4bf5b51dd24363aea2e5d0bae27a6fa"
+      "source": "expo/skills",
+      "sourceType": "github"
     },
     "eas-update-insights": {
-      "source": "expo/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "plugins/expo/skills/eas-update-insights/SKILL.md",
-      "computedHash": "295e60284aff7236a8a3bf65e91db0fd52d27c4f0d6507cbc39f65e836748de0"
+      "source": "expo/skills",
+      "sourceType": "github"
     },
     "expo-cicd-workflows": {
-      "source": "expo/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "plugins/expo/skills/expo-cicd-workflows/SKILL.md",
-      "computedHash": "700b20b575fcbe75ad238b41a0bd57938abe495e62dc53e05400712ab01ee7c0"
+      "source": "expo/skills",
+      "sourceType": "github"
     },
     "expo-dev-client": {
-      "source": "expo/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "plugins/expo/skills/expo-dev-client/SKILL.md",
-      "computedHash": "1e6884aa880a5d1cec669d37935a0fe0a57507cc0ff4cb17e7b183adcf2ff535"
+      "source": "expo/skills",
+      "sourceType": "github"
+    },
+    "expo-native-ui": {
+      "commit": "1223b9b2e3e2081f6728369472601990515d9c58",
+      "computedHash": "6f2514b968534810bbabec5003d7ff9caa8553385e19fe6d6a7685ab5882e744",
+      "skillPath": "plugins/expo/skills/expo-native-ui/SKILL.md",
+      "source": "expo/skills",
+      "sourceType": "github"
+    },
+    "expo-router": {
+      "commit": "1223b9b2e3e2081f6728369472601990515d9c58",
+      "computedHash": "ee023d92fdf52f8ddf50c267b72e453e592249110e9ad262ed186248bc296199",
+      "skillPath": "plugins/expo/skills/expo-router/SKILL.md",
+      "source": "expo/skills",
+      "sourceType": "github"
     },
     "expo-tailwind-setup": {
-      "source": "expo/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "plugins/expo/skills/expo-tailwind-setup/SKILL.md",
-      "computedHash": "dc063bbbc49d87cd68e681a8af2104ce08c52a8b507c90c8549e4a8a3ac24715"
+      "source": "expo/skills",
+      "sourceType": "github"
+    },
+    "expo-ui": {
+      "commit": "1223b9b2e3e2081f6728369472601990515d9c58",
+      "computedHash": "7314eef4d38959d0223f70ed05df364ef67b976dc181fa223cc482af338bc3d2",
+      "skillPath": "plugins/expo/skills/expo-ui/SKILL.md",
+      "source": "expo/skills",
+      "sourceType": "github"
+    },
+    "expo-upgrade": {
+      "commit": "1223b9b2e3e2081f6728369472601990515d9c58",
+      "computedHash": "3d0efaf3c53f700a2f75489ef2332733da6fba63aad5777a32c22fce70a41cce",
+      "skillPath": "plugins/expo/skills/expo-upgrade/SKILL.md",
+      "source": "expo/skills",
+      "sourceType": "github"
     },
     "native-data-fetching": {
-      "source": "expo/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "plugins/expo/skills/native-data-fetching/SKILL.md",
-      "computedHash": "3cd0ba91f359f9f84cd40f36f356287994a0e952520fac6e03ef7952d0397879"
+      "source": "expo/skills",
+      "sourceType": "github"
     },
     "upgrading-expo": {
-      "source": "expo/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "plugins/expo/skills/upgrading-expo/SKILL.md",
-      "computedHash": "2c65483a035341da654b92b130fd5b45690b139b624613dc94c414bae1067f6c"
+      "source": "expo/skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
