@@ -1,14 +1,30 @@
 {
   "fill": {
-    "automatic-gradient": "extended-srgb:0.00000,0.53333,1.00000,1.00000"
+    "linear-gradient": [
+      "srgb:0.06000,0.40000,0.43000,1.00000",
+      "srgb:0.02000,0.16000,0.19000,1.00000"
+    ]
   },
   "groups": [
     {
       "layers": [
         {
           "glass": true,
-          "image-name": "dumbbell-large-minimalistic-svgrepo-com.svg",
-          "name": "dumbbell-large-minimalistic-svgrepo-com"
+          "image-name": "barbell.svg",
+          "name": "barbell",
+          "fill-specializations": [
+            {
+              "value": {
+                "solid": "srgb:1.00000,0.70000,0.28000,1.00000"
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "solid": "srgb:1.00000,0.70000,0.28000,1.00000"
+              }
+            }
+          ]
         }
       ],
       "shadow": {
@@ -17,7 +33,37 @@
       },
       "translucency": {
         "enabled": true,
-        "value": 0.5
+        "value": 0.4
+      }
+    },
+    {
+      "layers": [
+        {
+          "glass": true,
+          "image-name": "owl.svg",
+          "name": "owl",
+          "fill-specializations": [
+            {
+              "value": {
+                "solid": "srgb:1.00000,1.00000,1.00000,1.00000"
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "solid": "srgb:0.95000,0.96000,0.97000,1.00000"
+              }
+            }
+          ]
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.4
       }
     }
   ],
