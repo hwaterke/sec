@@ -33,9 +33,6 @@
     },
     "plugins": [
       "expo-router",
-      "expo-sharing",
-      "expo-sqlite",
-      "expo-font",
       [
         "expo-splash-screen",
         {
@@ -48,8 +45,7 @@
             "backgroundColor": "#000000"
           }
         }
-      ],
-      "expo-status-bar"
+      ]
     ],
     "owner": "nauktis"
   }
