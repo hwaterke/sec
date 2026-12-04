@@ -1,4 +1,3 @@
-import 'react-native-reanimated'
 import {useMigrations} from 'drizzle-orm/expo-sqlite/migrator'
 import {useDrizzleStudio} from 'expo-drizzle-studio-plugin'
 import {DarkTheme, DefaultTheme, Stack, ThemeProvider} from 'expo-router'
