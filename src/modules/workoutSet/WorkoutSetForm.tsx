@@ -49,7 +49,7 @@ export const WorkoutSetForm = ({exercise, onSubmit, initialValues}: Props) => {
               onBlur: z
                 .string()
                 .refine((value) => /^\d{4}-[01]\d-\d{2}$/.test(value), {
-                  message: 'Must be a valid date in the format YYYY-MM-DD',
+                  error: 'Must be a valid date in the format YYYY-MM-DD',
                 }),
             }}
           >
@@ -83,7 +83,7 @@ export const WorkoutSetForm = ({exercise, onSubmit, initialValues}: Props) => {
               onBlur: z
                 .string()
                 .refine((value) => /^\d{2}:\d{2}:\d{2}$/.test(value), {
-                  message: 'Must be a valid time in the format HH:MM:SS',
+                  error: 'Must be a valid time in the format HH:MM:SS',
                 }),
             }}
           >
@@ -224,7 +224,7 @@ export const WorkoutSetForm = ({exercise, onSubmit, initialValues}: Props) => {
               onBlur: z
                 .string()
                 .refine((value) => /^\d{2}:\d{2}:\d{2}$/.test(value), {
-                  message: 'Must be a valid time in the format HH:MM:SS',
+                  error: 'Must be a valid time in the format HH:MM:SS',
                 }),
             }}
           >
