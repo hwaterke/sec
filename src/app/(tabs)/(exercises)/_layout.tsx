@@ -8,7 +8,7 @@ export default function ExercisesLayout() {
         name="index"
         options={{
           title: 'Exercises',
-          headerLargeTitle: true,
+          headerLargeTitleEnabled: true,
         }}
       />
       <Stack.Screen

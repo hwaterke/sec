@@ -5,7 +5,7 @@ export default function SettingsLayout() {
     <Stack>
       <Stack.Screen
         name="index"
-        options={{title: 'Settings', headerLargeTitle: true}}
+        options={{title: 'Settings', headerLargeTitleEnabled: true}}
       />
       <Stack.Screen name="database" options={{title: 'Database'}} />
       <Stack.Screen name="version" options={{title: 'Version'}} />

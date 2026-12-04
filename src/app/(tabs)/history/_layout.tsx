@@ -5,7 +5,7 @@ export default function HistoryLayout() {
     <Stack>
       <Stack.Screen
         name="index"
-        options={{title: 'History', headerLargeTitle: true}}
+        options={{title: 'History', headerLargeTitleEnabled: true}}
       />
     </Stack>
   )
