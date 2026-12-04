@@ -29,7 +29,7 @@
       }
     },
     "runtimeVersion": {
-      "policy": "sdkVersion"
+      "policy": "appVersion"
     },
     "plugins": [
       "expo-router",
