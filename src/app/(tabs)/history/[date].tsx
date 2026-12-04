@@ -7,18 +7,18 @@ import {
 import React, {useCallback, useEffect, useState} from 'react'
 import {SectionList, Text, TouchableOpacity, View} from 'react-native'
 import {groupBy, isNullish} from 'remeda'
-import {SectionHeader} from '../../../components/SectionHeader'
-import {TimeSince} from '../../../components/TimeSince'
-import {WorkoutSetRow} from '../../../components/WorkoutSetRow'
-import {WorkoutSetWithExercise} from '../../../database/schema'
-import {WorkoutSetService} from '../../../services/WorkoutSetService'
-import {theme} from '../../../theming/theme'
+import {SectionHeader} from '@/components/SectionHeader'
+import {TimeSince} from '@/components/TimeSince'
+import {WorkoutSetRow} from '@/components/WorkoutSetRow'
+import {WorkoutSetWithExercise} from '@/database/schema'
+import {WorkoutSetService} from '@/services/WorkoutSetService'
+import {theme} from '@/theming/theme'
 import {
   formatDate,
   formatEpochTime,
   formatTimeBetween,
-} from '../../../utils/formatters'
-import {TextButton} from '../../../components/TextButton'
+} from '@/utils/formatters'
+import {TextButton} from '@/components/TextButton'
 
 export default function HistoryDayScreen() {
   const router = useRouter()

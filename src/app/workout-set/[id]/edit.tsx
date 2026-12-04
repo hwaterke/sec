@@ -3,11 +3,11 @@ import {useEffect, useState} from 'react'
 import {Text, View} from 'react-native'
 import {isNullish} from 'remeda'
 import {Temporal} from 'temporal-polyfill'
-import {Button} from '../../../components/Button'
-import {WorkoutSetWithExercise} from '../../../database/schema'
-import {WorkoutSetForm} from '../../../modules/workoutSet/WorkoutSetForm'
-import {WorkoutSetService} from '../../../services/WorkoutSetService'
-import {epochFromDateAndTime} from '../../../utils/formatters'
+import {Button} from '@/components/Button'
+import {WorkoutSetWithExercise} from '@/database/schema'
+import {WorkoutSetForm} from '@/modules/workoutSet/WorkoutSetForm'
+import {WorkoutSetService} from '@/services/WorkoutSetService'
+import {epochFromDateAndTime} from '@/utils/formatters'
 
 export default function WorkoutSetEditScreen() {
   const router = useRouter()

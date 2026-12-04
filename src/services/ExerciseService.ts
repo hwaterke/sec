@@ -1,7 +1,7 @@
 import {eq} from 'drizzle-orm'
-import {db} from '../database/datasource'
-import {exercisesTable, InsertExercise} from '../database/schema'
-import {nilAndEmptyToNull} from '../database/utils'
+import {db} from '@/database/datasource'
+import {exercisesTable, InsertExercise} from '@/database/schema'
+import {nilAndEmptyToNull} from '@/database/utils'
 
 export const ExerciseService = {
   getAll: async () => {

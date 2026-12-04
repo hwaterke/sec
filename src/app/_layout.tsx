@@ -6,9 +6,9 @@ import {StatusBar} from 'expo-status-bar'
 import {Text, useColorScheme} from 'react-native'
 import {SafeAreaView} from 'react-native-safe-area-context'
 import {isNullish} from 'remeda'
-import {db, expoDb} from '../database/datasource'
-import migrations from '../database/drizzle/migrations'
-import '../global.css'
+import {db, expoDb} from '@/database/datasource'
+import migrations from '@/database/drizzle/migrations'
+import '@/global.css'
 
 export default function RootLayout() {
   const colorScheme = useColorScheme()

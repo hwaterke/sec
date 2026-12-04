@@ -1,13 +1,13 @@
 import {desc, eq, sql} from 'drizzle-orm'
-import {db} from '../database/datasource'
+import {db} from '@/database/datasource'
 import {
   exercisesTable,
   InsertWorkoutSet,
   WorkoutSet,
   workoutSetsTable,
   WorkoutSetWithExercise,
-} from '../database/schema'
-import {nilAndEmptyToNull} from '../database/utils'
+} from '@/database/schema'
+import {nilAndEmptyToNull} from '@/database/utils'
 import {isNullish} from 'remeda'
 
 export const WorkoutSetService = {

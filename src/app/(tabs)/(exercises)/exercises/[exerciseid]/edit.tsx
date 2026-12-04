@@ -1,9 +1,9 @@
 import React from 'react'
 import {ScrollView, Text} from 'react-native'
-import {Button} from '../../../../../components/Button'
-import {useExercise} from '../../../../../hooks/useExercise'
-import {ExerciseService} from '../../../../../services/ExerciseService'
-import {ExerciseForm} from '../../../../../modules/exercises/ExerciseForm'
+import {Button} from '@/components/Button'
+import {useExercise} from '@/hooks/useExercise'
+import {ExerciseService} from '@/services/ExerciseService'
+import {ExerciseForm} from '@/modules/exercises/ExerciseForm'
 import {useLocalSearchParams, useRouter} from 'expo-router'
 
 export default function ExerciseEditScreen() {

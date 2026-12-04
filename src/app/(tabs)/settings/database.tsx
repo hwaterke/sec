@@ -1,7 +1,7 @@
 import {Button, Form, Host, Section, Text} from '@expo/ui/swift-ui'
 import React from 'react'
 import {Alert} from 'react-native'
-import {DatabaseService} from '../../../database/database-service'
+import {DatabaseService} from '@/database/database-service'
 
 export default function DatabaseSettings() {
   return (

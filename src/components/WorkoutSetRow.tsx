@@ -1,6 +1,6 @@
 import React from 'react'
 import {Text, View} from 'react-native'
-import {formatEpochTimestamp} from '../utils/formatters'
+import {formatEpochTimestamp} from '@/utils/formatters'
 import {WorkoutSetMetrics} from './WorkoutSetMetrics'
 
 type Props = {

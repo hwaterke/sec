@@ -9,9 +9,9 @@ import {
   View,
 } from 'react-native'
 import {Calendar, DateData} from 'react-native-calendars'
-import {TextButton} from '../../../components/TextButton'
-import {WorkoutSetService} from '../../../services/WorkoutSetService'
-import {formatDate} from '../../../utils/formatters'
+import {TextButton} from '@/components/TextButton'
+import {WorkoutSetService} from '@/services/WorkoutSetService'
+import {formatDate} from '@/utils/formatters'
 
 export default function HistoryScreen() {
   const [showCalendar, setShowCalendar] = useState(true)

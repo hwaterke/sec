@@ -1,10 +1,10 @@
 import {useLocalSearchParams, useRouter} from 'expo-router'
 import {Text, View} from 'react-native'
 import {Temporal} from 'temporal-polyfill'
-import {useExercise} from '../../../hooks/useExercise'
-import {WorkoutSetForm} from '../../../modules/workoutSet/WorkoutSetForm'
-import {WorkoutSetService} from '../../../services/WorkoutSetService'
-import {epochFromDateAndTime} from '../../../utils/formatters'
+import {useExercise} from '@/hooks/useExercise'
+import {WorkoutSetForm} from '@/modules/workoutSet/WorkoutSetForm'
+import {WorkoutSetService} from '@/services/WorkoutSetService'
+import {epochFromDateAndTime} from '@/utils/formatters'
 
 export default function WorkoutSetAddScreen() {
   const router = useRouter()

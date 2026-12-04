@@ -2,9 +2,9 @@ import {Stack, useFocusEffect, useRouter} from 'expo-router'
 import React, {useCallback, useEffect, useState} from 'react'
 import {SectionList, Text, TouchableOpacity, View} from 'react-native'
 import {groupBy, sortBy} from 'remeda'
-import {SectionHeader} from '../../../components/SectionHeader'
-import {Exercise} from '../../../database/schema'
-import {ExerciseService} from '../../../services/ExerciseService'
+import {SectionHeader} from '@/components/SectionHeader'
+import {Exercise} from '@/database/schema'
+import {ExerciseService} from '@/services/ExerciseService'
 
 export default function ExerciseListScreen() {
   const router = useRouter()

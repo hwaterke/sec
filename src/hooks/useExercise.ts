@@ -1,7 +1,7 @@
 import {useFocusEffect} from 'expo-router'
 import {useCallback, useEffect, useState} from 'react'
-import {Exercise} from '../database/schema'
-import {ExerciseService} from '../services/ExerciseService'
+import {Exercise} from '@/database/schema'
+import {ExerciseService} from '@/services/ExerciseService'
 
 export const useExercise = ({
   id,

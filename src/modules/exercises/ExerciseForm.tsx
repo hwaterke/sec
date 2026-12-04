@@ -2,9 +2,9 @@ import {useForm} from '@tanstack/react-form'
 import React from 'react'
 import {Switch, Text, View} from 'react-native'
 import {z} from 'zod'
-import {Button} from '../../components/Button'
-import {ErrorText, Label} from '../../components/Text'
-import {Input, Textarea} from '../../components/TextInput'
+import {Button} from '@/components/Button'
+import {ErrorText, Label} from '@/components/Text'
+import {Input, Textarea} from '@/components/TextInput'
 
 export type FormValues = {
   name: string

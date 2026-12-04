@@ -1,7 +1,7 @@
 import {router} from 'expo-router'
 import {ScrollView} from 'react-native'
-import {ExerciseForm} from '../../../../modules/exercises/ExerciseForm'
-import {ExerciseService} from '../../../../services/ExerciseService'
+import {ExerciseForm} from '@/modules/exercises/ExerciseForm'
+import {ExerciseService} from '@/services/ExerciseService'
 
 export default function ExerciseAddScreen() {
   return (
