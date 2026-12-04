@@ -4,7 +4,7 @@ import {
   useLocalSearchParams,
   useRouter,
 } from 'expo-router'
-import React, {useCallback, useEffect, useState} from 'react'
+import React, {useCallback, useState} from 'react'
 import {SectionList, Text, TouchableOpacity, View} from 'react-native'
 import {groupBy, isNullish} from 'remeda'
 import {SectionHeader} from '@/components/SectionHeader'
@@ -28,13 +28,6 @@ export default function HistoryDayScreen() {
 
   const [workoutSets, setWorkoutSets] = useState<WorkoutSetWithExercise[]>([])
 
-  const [setByExercise, setSetByExercise] = useState<
-    {
-      title: string
-      data: WorkoutSetWithExercise[]
-    }[]
-  >([])
-
   useFocusEffect(
     useCallback(() => {
       const main = async () => {
@@ -47,16 +40,12 @@ export default function HistoryDayScreen() {
     }, [date])
   )
 
-  useEffect(() => {
-    const byExercise = groupBy(workoutSets, (ws) => ws.exerciseId)
-
-    setSetByExercise(
-      Object.entries(byExercise).map(([_, workoutSets]) => ({
-        title: workoutSets[0].exercise.name,
-        data: workoutSets,
-      }))
-    )
-  }, [workoutSets])
+  const setByExercise = Object.values(
+    groupBy(workoutSets, (ws) => ws.exerciseId)
+  ).map((workoutSets) => ({
+    title: workoutSets[0].exercise.name,
+    data: workoutSets,
+  }))
 
   if (workoutSets.length === 0) {
     return (

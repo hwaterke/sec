@@ -1,5 +1,5 @@
 import {Stack, useFocusEffect, useRouter} from 'expo-router'
-import React, {useCallback, useEffect, useState} from 'react'
+import React, {useCallback, useState} from 'react'
 import {SectionList, Text, TouchableOpacity, View} from 'react-native'
 import {groupBy, sortBy} from 'remeda'
 import {SectionHeader} from '@/components/SectionHeader'
@@ -10,9 +10,6 @@ export default function ExerciseListScreen() {
   const router = useRouter()
   const [exercises, setExercises] = useState<Exercise[]>([])
   const [searchText, setSearchText] = useState('')
-  const [exercisesByMuscle, setExercisesByMuscle] = useState<
-    {title: string; data: Exercise[]}[]
-  >([])
 
   useFocusEffect(
     useCallback(() => {
@@ -25,26 +22,20 @@ export default function ExerciseListScreen() {
   )
 
   // Group exercises by muscle and filter by search text
-  useEffect(() => {
-    const filteredExercises = exercises.filter((exercise) =>
-      exercise.name.toLowerCase().includes(searchText.toLowerCase())
-    )
-
-    const byMuscle = groupBy(
-      filteredExercises,
-      (exercise) => exercise.muscle ?? ''
-    )
-
-    setExercisesByMuscle(
-      sortBy(
-        Object.entries(byMuscle).map(([muscle, exercises]) => ({
-          title: muscle,
-          data: exercises,
-        })),
-        (item) => item.title
-      )
-    )
-  }, [exercises, searchText])
+  const filteredExercises = exercises.filter((exercise) =>
+    exercise.name.toLowerCase().includes(searchText.toLowerCase())
+  )
+  const byMuscle = groupBy(
+    filteredExercises,
+    (exercise) => exercise.muscle ?? ''
+  )
+  const exercisesByMuscle = sortBy(
+    Object.entries(byMuscle).map(([muscle, exercises]) => ({
+      title: muscle,
+      data: exercises,
+    })),
+    (item) => item.title
+  )
 
   return (
     <>
